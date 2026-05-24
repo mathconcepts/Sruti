@@ -1,0 +1,28 @@
+# Decision taxonomy for SLMTS Stream 3
+# Tags are attached to decisions to enable filtering and contradiction detection
+
+epic_tags:
+  - "epic:3.1"
+  - "epic:3.2"
+  - "epic:3.3"
+  - "epic:3.4"
+  - "epic:3.5"
+
+scope_tags:
+  - "scope:stream3"
+  - "scope:school"
+  - "scope:infrastructure"
+  - "scope:ux"
+  - "scope:data"
+  - "scope:security"
+
+reversibility_tags:
+  - "reversibility:easy"
+  - "reversibility:medium"
+  - "reversibility:hard"
+
+status_tags:
+  - "status:decided"
+  - "status:superseded"
+  - "status:contradicted"
+  - "status:draft"

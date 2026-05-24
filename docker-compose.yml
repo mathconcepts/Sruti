@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+  sruti:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - sruti_data:/app/data
+      - ./schools:/app/schools:ro
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - SCHOOL_ID=${SCHOOL_ID:-slmts}
+      - DATA_DIR=/app/data
+      - SCHOOLS_DIR=/app/schools
+      - PORT=3001
+      - LOG_LEVEL=${LOG_LEVEL:-info}
+      # Optional web auth
+      # - WEB_AUTH_USER=${WEB_AUTH_USER}
+      # - WEB_AUTH_PASS=${WEB_AUTH_PASS}
+    ports:
+      - "${PORT:-3001}:3001"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3001/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  sruti_data:

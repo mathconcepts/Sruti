@@ -1,0 +1,32 @@
+id: slmts
+name: SLMTS (Sri Lanka Maths and Technology School)
+language: en
+
+roles:
+  - Guruvu
+  - TA
+  - Acharya
+  - Student
+
+epics:
+  - id: "3.1"
+    name: Trackers
+    description: Student progress tracking tools
+  - id: "3.2"
+    name: NaradaLMS
+    description: Learning management system
+  - id: "3.3"
+    name: Voice AI
+    description: Voice-based AI tutoring
+  - id: "3.4"
+    name: Certs
+    description: Certificate generation and issuance
+  - id: "3.5"
+    name: Registration
+    description: Student and volunteer registration
+
+web:
+  auth:
+    enabled: false
+    user: ""
+    pass: ""

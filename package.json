@@ -1,0 +1,39 @@
+{
+  "name": "sruti",
+  "version": "0.1.0",
+  "description": "Decision DNA for volunteer-driven schools — a causal graph ledger that captures, structures, and connects decisions made in WhatsApp chat",
+  "license": "MIT",
+  "author": "SLMTS Automation",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "start": "bun run dist/index.js",
+    "web:dev": "cd web && bun run dev",
+    "web:build": "cd web && bun run build",
+    "sruti": "bun run src/cli/index.ts",
+    "purge": "bun run src/cli/index.ts purge",
+    "reindex": "bun run src/cli/index.ts reindex",
+    "seed": "bun run src/cli/index.ts seed",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "lint": "bunx oxlint src/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@whiskeysockets/baileys": "^6.7.16",
+    "better-sqlite3": "^9.6.0",
+    "commander": "^12.1.0",
+    "js-yaml": "^4.1.0",
+    "nanoid": "^5.0.7",
+    "pino": "^9.3.2",
+    "pino-pretty": "^11.2.2",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.3"
+  }
+}

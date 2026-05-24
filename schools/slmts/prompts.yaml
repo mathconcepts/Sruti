@@ -1,0 +1,46 @@
+# Coach prompt templates — loaded per school so they can be translated
+# Variables: {dec_id}, {title}, {alternatives}, {tradeoff}, {affected}
+
+in_thread_confirm:
+  en: |
+    🎯 Looks like a decision: *{dec_id}*
+    _"{title}"_
+
+    React 👍 to log · ❌ to dismiss · 🤔 to ask the proposer · 🤫 to shush this thread
+  te: |
+    🎯 ఒక నిర్ణయం వచ్చింది: *{dec_id}*
+    _"{title}"_
+
+    👍 నమోదు చేయడానికి · ❌ తిరస్కరించడానికి · 🤔 ప్రపోజర్‌ని అడగడానికి · 🤫 నిశ్శబ్దం చేయడానికి
+
+coach_dm:
+  en: |
+    🎯 *Decision structured by Sruti* — please confirm or edit:
+
+    *{dec_id}*: {title}
+
+    *Alternatives I see:*
+    {alternatives}
+
+    *Trade-off I infer:*
+      {tradeoff}
+
+    *Who's affected:*
+      {affected}
+
+    React 👍 to confirm all · Reply to edit any field · I'll commit as-is in 48h.
+  te: |
+    🎯 *సృతి ద్వారా నిర్ణయం నిర్మించబడింది* — దయచేసి నిర్ధారించండి లేదా సవరించండి:
+
+    *{dec_id}*: {title}
+
+    *నేను చూసిన ప్రత్యామ్నాయాలు:*
+    {alternatives}
+
+    *నేను అనుమానించిన రాజీ:*
+      {tradeoff}
+
+    *ఎవరు ప్రభావితమవుతున్నారు:*
+      {affected}
+
+    👍 అన్నీ నిర్ధారించడానికి · ఏదైనా ఎడిట్ చేయడానికి రిప్లై చేయండి · 48h లో నేను commit చేస్తాను.

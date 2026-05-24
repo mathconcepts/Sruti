@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.local
+*.db
+*.db-shm
+*.db-wal
+data/
+baileys_auth/
+web/.next/
+web/out/
+web/node_modules/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+# PII redaction configuration for SLMTS
+# adult_allowlist: names that are SAFE to send to external LLM APIs
+# patterns: regex patterns to scrub from messages before sending
+
+adult_allowlist:
+  - "Giri"
+  - "Rajeshwari"
+  - "Sruti"
+  - "Narada"
+
+patterns:
+  - name: phone_india
+    regex: '(\+?91[-\s]?)?[6-9]\d{9}'
+    replacement: "[PHONE]"
+  - name: phone_intl
+    regex: '\+\d{1,3}[-\s]?\(?\d{1,4}\)?[-\s]?\d{1,4}[-\s]?\d{1,9}'
+    replacement: "[PHONE]"
+  - name: email
+    regex: '[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}'
+    replacement: "[EMAIL]"
+  - name: aadhaar
+    regex: '\d{4}[-\s]?\d{4}[-\s]?\d{4}'
+    replacement: "[ID]"
+  - name: exam_score
+    regex: '\d+/\d+\s*(marks?|score|points?)'
+    replacement: "[SCORE]"
+  - name: rupees
+    regex: '₹\s*\d[\d,]*(\.\d{2})?'
+    replacement: "[AMOUNT]"
